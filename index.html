@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A curated credits wall of resources, datasets, papers, and references used for the Bhasha LLM project."
+    />
+    <title>Bhasha LLM Credits | Resources & References</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Manrope:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="hero">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Bhasha LLM Credits home">
+          <span class="brand-mark">भ</span>
+          <span>Bhasha LLM Credits</span>
+        </a>
+        <div class="nav-actions">
+          <a class="nav-link" href="#resources">Browse references</a>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme">
+            Dark theme
+          </button>
+        </div>
+      </nav>
+
+      <section class="hero-grid" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">Credits ledger for open knowledge</p>
+          <h1>Every dataset, paper, and resource behind our work, documented beautifully.</h1>
+        </div>
+
+        <aside class="hero-card" aria-label="Project resource summary">
+          <div class="card-ring"></div>
+          <p class="label">Live index</p>
+          <strong id="resourceCount">0</strong>
+          <span>referenced items</span>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="resources" id="resources">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Reference library</p>
+            <h2>Resources we used and acknowledge</h2>
+          </div>
+          <div class="search-wrap">
+            <label for="searchInput">Search resources</label>
+            <input id="searchInput" type="search" placeholder="Search title, tag, author..." />
+          </div>
+        </div>
+
+        <div class="filters" aria-label="Resource filters">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="Paper">Papers</button>
+          <button class="filter" type="button" data-filter="Dataset">Datasets</button>
+        </div>
+
+        <div class="resource-grid" id="resourceGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>No resources match that search.</p>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <p>Bhasha LLM Credits</p>
+      <p>Built as a static QR-ready credits wall for transparent research attribution.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
